@@ -22,7 +22,6 @@
 ![CSS3](https://img.shields.io/badge/CSS-3-3178c6?logo=css&logoColor=3178c6)
 ![Docker](https://img.shields.io/badge/docker-257bd6?logo=docker&logoColor=white)
 ![GIT](https://img.shields.io/badge/GIT-gray?logo=Git)
-![SQL](https://img.shields.io/badge/SQLite-gray?logo=SQLite)
 
 ---
 
