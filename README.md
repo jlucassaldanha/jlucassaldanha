@@ -26,7 +26,7 @@
 ---
 
 - **Front-end**: React, Next.js, Angular, TypeScript, Tailwind, Axios, Vite, TansTack, ContextAPI  
-- **Back-end**: Python, FastAPI, Node.js 
+- **Back-end**: Python, FastAPI, Node.js, C# .NET 
 - **Banco de Dados**: SQLite, PostgreSQL, MongoDB  
 - **Outros**: Git, Vercel, CI/CD
 
